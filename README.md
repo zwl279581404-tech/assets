@@ -19,4 +19,4 @@ blockchains/smartchain/assets/0x0e90b2fd9bb2fb730edadc9b36a9f2b493455aaa/info.js
 
   "id": "0x0e90b2fd9bb2fb730edadc9b36a9f2b493455aaa"
 
-}
+} 
